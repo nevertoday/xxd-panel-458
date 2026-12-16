@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 458"
+  short_description: "荧光排线：把照片主体收成直线、正圆和半圆弧，用荧光斜排线织成上下两块色面"
+  default_prompt: "Use $xxd-panel-458 to turn my photo into Fluorescent Hatch artwork."

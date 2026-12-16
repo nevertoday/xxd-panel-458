@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 458｜Fluorescent Hatch: keeps the photograph and rebuilds the subject and structure as straight lines, perfect circles and half-circle arcs in uniform black monoline. Colour exists only as evenly spaced diagonal hatching and diamond cross-hatching, with no flat fills; the black line overlaps the hatch and ends flush at the edges. Each field takes one hue from the photo, pushed to fluorescent high chroma, high-key and analogous, on a cool off-white ground. A narrower field sits above a wider one, centered and low; the lower field holds the subject, the upper a one-line title of an object or place, same pen, any language, Chinese in simplified characters, no reflective sentiment. Wide empty margins outweigh the drawing. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-458 or asks for fluorescent hatch fields or Swiss monoline type from a photo.",
+  "short_description": "荧光排线：把照片主体收成直线、正圆和半圆弧，用荧光斜排线织成上下两块色面",
+  "zh-CN": {
+    "name": "荧光排线",
+    "tagline": "把照片主体收成直线、正圆和半圆弧，用荧光排线织成色面。",
+    "look": "上半留着原照片，真实的摄影样子还在，这里不加字。下半是冷灰白的底，主体和结构收成直线、正圆和半圆弧拼成的几何线构，用等宽的黑色单线叠在硬边的矩形色面上；颜色不平涂，只由等距的平行斜排线和菱形交叉网线织成，黑线透在排线上，端点齐切在色面边上。色相取自照片，一块色面一个色，提到荧光那样的高纯度，明度偏高，邻近色并排，干净透亮。窄的一块在上、宽的一块在下，沿中轴对称，重心偏下，下块是主体，上块是一行题签，题签写照片里的物件或地点，和线构同一支笔，用到中文时写简体，不写感悟；整组只占下半中央，空白明显多于图文，四周页边留宽，不碰画边，空白里不加装饰。",
+    "traits": [
+      "等宽黑色单线",
+      "斜排线与菱形网线",
+      "荧光硬边色面",
+      "冷灰白底与大留白",
+      "同笔一行题签"
+    ],
+    "good": [
+      "结构清楚的单个主体：一个人、一只猫、一片叶子、一杯饮料",
+      "能收成线构的景物：一座山、一排椅子、一片球场、一面屋顶",
+      "颜色少而清楚的照片，色面可以从中各取一色"
+    ],
+    "poor": [
+      "想要平涂、渐变，或把下半画回照片的需求",
+      "想要更多颜色，或在空白处加边框和图饰的需求",
+      "想写心情、口号或好几行说明的需求，题签只写物件或地点",
+      "主体散、结构认不出的杂乱画面，线构无从落笔"
+    ]
+  },
+  "en": {
+    "name": "Fluorescent Hatch",
+    "tagline": "Rebuilds the subject as straight lines, circles and arcs on two fluorescent hatch fields.",
+    "look": "The upper half keeps the photograph, with its true photographic look and no words added there. The lower half is a cool off-white ground where the subject and its structure become a geometric line construction of straight lines, perfect circles and half-circle arcs, drawn in uniform black monoline over hard-edged rectangular fields; colour is not a flat fill but is woven from evenly spaced parallel diagonal hatching and diamond cross-hatching, the black line overlapping the hatch and ending flush with the field edges. The hues come from the photograph, one colour to a field, pushed to a fluorescent high chroma, high in value, analogous colours side by side, clean and translucent. A narrower field sits above a wider one, symmetric on the centre axis with the weight low; the lower field holds the subject and the upper field a single title line naming an object or place in the photograph, drawn with the same pen, in any language, in simplified characters when the words are Chinese, with no reflective sentiment, the group only in the centre of the lower half, empty space clearly larger than the drawing, wide margins on every side, nothing touching the edge, and nothing decorative in the blank.",
+    "traits": [
+      "Uniform black monoline",
+      "Diagonal and diamond hatching",
+      "Fluorescent hard-edged fields",
+      "Cool off-white and wide margins",
+      "One title line in the same pen"
+    ],
+    "good": [
+      "A single subject with a clear structure: a person, a cat, a leaf, a drink",
+      "A scene that can become a line construction: a mountain, a row of chairs, a court, a roof",
+      "A photo with few, clear colours, so each field can take one"
+    ],
+    "poor": [
+      "Requests for flat colour, a gradient, or a photograph in the lower half",
+      "Requests for more colours, or for a border and ornaments in the blank",
+      "Requests for a feeling, a slogan or several lines of copy, since the title only names an object or place",
+      "A cluttered photo with no clear subject or structure for the line construction to follow"
+    ]
+  },
+  "ja": {
+    "name": "蛍光斜線",
+    "tagline": "写真の主体を直線と円と半円弧にまとめ、蛍光の斜線で織った色面の上に置きます。",
+    "look": "上半分は元の写真のまま、本物の写真の見え方を残し、ここに文字は足しません。下半分は冷たい灰白の地で、主体と構造を直線と正円と半円弧で組んだ幾何の線の構成にし、等しい太さの黒い単線を縁の硬い矩形の色面の上に重ね、色は平塗りではなく等間隔の斜め平行線と菱形の交差線だけで織り、黒い線は透けて端を色面の縁で揃えて切ります。色相は写真から取り、色面ごとに一色を蛍光の高い彩度へ上げ、高い明度で近い色を並べ、澄んで透けています。狭い面を広い面の上に中軸対称で積み、重心は低く、下に主体、上に一行の題を置き、題は写真の物か場所の名を線の構成と同じ筆で書き、中国語なら簡体字、感想は書かず、まとまりは下半分の中央だけで余白の方が多く、四周は広く縁に触れず、余白に飾りはありません。",
+    "traits": [
+      "等しい太さの黒い単線",
+      "斜め平行線と菱形交差線",
+      "蛍光の硬辺色面",
+      "冷たい灰白と広い余白",
+      "同じ筆の一行の題"
+    ],
+    "good": [
+      "構造がはっきりした単体：人、猫、葉、一杯の飲み物",
+      "線の構成にできる景物：山、椅子の列、コート、屋根",
+      "色が少なく明確な写真（色面がそれぞれ一色を取れます）"
+    ],
+    "poor": [
+      "平塗りやグラデーションにしたい、下半分を写真のままにしたい場合",
+      "色をさらに増やしたい、余白に枠や飾りを足したい場合",
+      "感想やスローガン、何行もの説明を書きたい場合（題は物か場所の名だけです）",
+      "主体が散らばり、構造の読めない雑然とした写真"
+    ]
+  },
+  "ko": {
+    "name": "형광 빗금",
+    "tagline": "사진 속 주체를 직선과 원과 반원호로 줄여 형광 빗금의 색면 위에 올립니다.",
+    "look": "위쪽은 원래 사진 그대로라 실제 사진의 모습이 남고, 그곳에는 글자를 더하지 않습니다. 아래쪽은 차가운 회백색 바닥 위에서 주체와 구조를 직선, 완전한 원, 반원호로 이은 기하 선으로 줄이고, 굵기가 같은 검은 단선을 경계가 반듯한 직사각형 색면 위에 겹치며, 색은 면을 통째로 칠하지 않고 간격이 고른 평행 사선과 마름모 교차선으로만 짜이고, 검은 선은 그 위로 비치며 끝은 색면 경계에서 가지런히 잘립니다. 색상은 사진에서 가져오고 색면마다 한 색을 형광의 높은 순도까지 올리며, 명도는 높고 이웃한 색을 나란히 두어 맑고 투과되어 보입니다. 좁은 면이 넓은 면 위에 중심축으로 대칭을 이루고 무게는 아래에 있으며, 아래 면은 주체, 위 면은 한 줄 제목이고, 제목은 사진 속 물건이나 장소의 이름을 선과 같은 붓으로 쓰며, 중국어를 쓸 때는 간체이고 감상은 쓰지 않으며, 묶음은 아래쪽 한가운데만 차지하고 빈곳이 그림과 글보다 분명 많으며, 가장자리 여백은 넓고 끝에 닿지 않으며 빈곳에 장식은 없습니다.",
+    "traits": [
+      "같은 굵기의 검은 단선",
+      "사선과 마름모 빗금",
+      "형광에 가까운 반듯한 색면",
+      "차가운 회백과 넓은 여백",
+      "같은 붓의 한 줄 제목"
+    ],
+    "good": [
+      "구조가 분명한 하나의 주체: 사람, 고양이, 잎, 음료 한 잔",
+      "선으로 줄일 수 있는 장면: 산, 의자 줄, 코트, 지붕",
+      "색이 적고 분명한 사진(색면이 각각 한 색을 가져옵니다)"
+    ],
+    "poor": [
+      "면을 통째로 칠하거나 그라데이션을 원하거나, 아래쪽을 사진으로 남기고 싶은 경우",
+      "색을 더 늘리거나, 빈곳에 테두리와 장식을 넣고 싶은 경우",
+      "감상, 구호, 여러 줄 설명을 쓰고 싶은 경우(제목은 물건이나 장소 이름만 씁니다)",
+      "주체가 흩어지고 구조가 읽히지 않는 어수선한 사진"
+    ]
+  },
+  "ar": {
+    "name": "التظليل الفلوري",
+    "tagline": "يختزل موضوع الصورة إلى خطوط ودوائر وأقواس فوق مساحتين من تظليل فلوري.",
+    "look": "يبقى النصف العلوي الصورة كما هي، بمظهرها الفوتوغرافي الحقيقي ومن دون كلمات مضافة. يصير النصف السفلي أرضية باردة بيضاء مائلة إلى الرمادي، ويُختزل الموضوع وبنيته إلى بناء خطي هندسي من خطوط مستقيمة ودوائر كاملة وأقواس نصف دائرة، بخط أسود أحادي متساوي السماكة فوق مساحات مستطيلة حادة الحواف، واللون ليس تعبئة مسطحة بل يُنسج فقط من خطوط مائلة متوازية متساوية البعد ومن شبكة معينة متقاطعة، ويشفّ الخط الأسود فوقها وتُقطع أطرافه بمحاذاة حدود المساحة. تُؤخذ الألوان من الصورة، لون واحد لكل مساحة يُرفع إلى تشبع فلوري عالٍ، مع قيمة ضوئية عالية وألوان متجاورة جنبًا إلى جنب، نظيفة وشفافة. تُكدس مساحة أضيق فوق مساحة أعرض على المحور والثقل في الأسفل، فالسفلى تحمل الموضوع والعليا عنوانًا من سطر واحد يسمي شيئًا أو مكانًا في الصورة بالقلم نفسه وبأي لغة، وبالأحرف الصينية المبسطة إذا استُخدمت الصينية، ومن دون انطباع وجداني، وتشغل المجموعة وسط النصف السفلي فقط، والفراغ أوضح من الرسم والكتابة، والهوامش واسعة من كل الجهات، ولا شيء يلمس الحافة، ولا زخرفة في الفراغ.",
+    "traits": [
+      "خط أسود أحادي متساوي السماكة",
+      "تظليل مائل وشبكة معينة",
+      "مساحات فلورية حادة الحواف",
+      "أرضية باردة فاتحة وهوامش واسعة",
+      "عنوان من سطر بالقلم نفسه"
+    ],
+    "good": [
+      "عنصر واحد واضح البنية: شخص، قطة، ورقة، مشروب",
+      "مشهد يمكن أن يصير بناءً خطيًا: جبل، صف مقاعد، ملعب، سقف",
+      "صورة بألوان قليلة واضحة، بحيث تأخذ كل مساحة لونًا"
+    ],
+    "poor": [
+      "طلب تعبئة مسطحة أو تدرجًا، أو إبقاء النصف السفلي صورة",
+      "طلب ألوانًا أكثر، أو إطارًا وزخرفة في الفراغ",
+      "طلب شعورًا أو شعارًا أو عدة أسطر، إذ لا يسمي العنوان إلا شيئًا أو مكانًا",
+      "صورة مزدحمة بلا موضوع واضح أو بنية يقدر البناء الخطي أن يتبعها"
+    ]
+  }
+}
