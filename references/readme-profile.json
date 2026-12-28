@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 458｜Fluorescent Hatch: keeps the photograph and rebuilds the subject and structure as straight lines, perfect circles and half-circle arcs in uniform black monoline. Colour exists only as evenly spaced diagonal hatching and diamond cross-hatching, with no flat fills; the black line overlaps the hatch and ends flush at the edges. Each field takes one hue from the photo, pushed to fluorescent high chroma, high-key and analogous, on a cool off-white ground. A narrower field sits above a wider one, centered and low; the lower field holds the subject, the upper a one-line title of an object or place, same pen, any language, Chinese in simplified characters, no reflective sentiment. Wide empty margins outweigh the drawing. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-458 or asks for fluorescent hatch fields or Swiss monoline type from a photo.",
-  "short_description": "荧光排线：把照片主体收成直线、正圆和半圆弧，用荧光斜排线织成上下两块色面",
+  "short_description": "荧光双色块·平行斜排线·瑞士色票：把照片主体收成直线、正圆和半圆弧，用荧光斜排线织成上下两块色面",
   "zh-CN": {
-    "name": "荧光排线",
+    "name": "荧光双色块·平行斜排线·瑞士色票",
+    "old_name": "荧光排线",
+    "open": "拿着针管笔贴着直尺沙沙地划，先排出荧光斜线，再往上面叠细黑圆弧。",
+    "points": [
+      {
+        "title": "顺着那抹粉落进花心",
+        "text": "荷塘那张的粉条里写着「زهرة اللوتس」，就是荷花的意思。下面那块铺着绿斜线和绿网线，中间的花瓣却换成了粉线，视线先被字接住，顺着这抹粉就落进了花心。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "用网线把鹅身和水面分开",
+        "text": "白天鹅和脚下的水面共用一片荧光黄。鹅身是单向斜线，从鹅腹底的横线往下叠成菱形网线。颜色没换，单斜线显得亮，网线显得更密更暗。两层线一接上，深浅就拉开了。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "先把平涂禁掉，用荧光斜线和菱形网线织出两块矩形。接着拿等宽黑笔把主体拆成直线和圆弧，线条一碰到边界就切断，标题也直接用这支笔写在上面那块里。",
+    "trick_prompt": "冷灰白底，不用平涂，用荧光斜线和菱形网线织出上窄下宽两块矩形；等宽黑线将主体拆成直线圆弧，齐切边界，上块同笔写标题。",
+    "when": "挑轮廓干脆、好拆成直线和圆弧的照片：天鹅、草地上的狗，或者海边的背影。",
     "tagline": "把照片主体收成直线、正圆和半圆弧，用荧光排线织成色面。",
     "look": "上半留着原照片，真实的摄影样子还在，这里不加字。下半是冷灰白的底，主体和结构收成直线、正圆和半圆弧拼成的几何线构，用等宽的黑色单线叠在硬边的矩形色面上；颜色不平涂，只由等距的平行斜排线和菱形交叉网线织成，黑线透在排线上，端点齐切在色面边上。色相取自照片，一块色面一个色，提到荧光那样的高纯度，明度偏高，邻近色并排，干净透亮。窄的一块在上、宽的一块在下，沿中轴对称，重心偏下，下块是主体，上块是一行题签，题签写照片里的物件或地点，和线构同一支笔，用到中文时写简体，不写感悟；整组只占下半中央，空白明显多于图文，四周页边留宽，不碰画边，空白里不加装饰。",
     "traits": [
